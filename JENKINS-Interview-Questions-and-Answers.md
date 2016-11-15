@@ -1,13 +1,13 @@
 # About Jenkins:
 
-Jenkins is an open source continuous integration tool written in Java. The project was forked from Hudson after a dispute with Oracle. Jenkins provides continuous integration services for software development. It is a server-based system running in a servlet container such as Apache Tomcat.It supports SCM tools including AccuRev, CVS, Subversion, Git, Mercurial, Perforce, Clearcase and RTC, and can execute Apache Ant and Apache Maven based projects as well as arbitrary shell scripts and Windows batch commands. Builds can be started by various means, including being triggered by commit in a version control system. Jenkins monitors executions of repeated jobs, such as building a software project or jobs run by cron.
+Jenkins is an open source continuous integration tool written in Java. The project was forked from Hudson after a dispute with Oracle. [Jenkins](http://tekslate.com/jenkins-training) provides continuous integration services for software development. It is a server-based system running in a servlet container such as Apache Tomcat.It supports SCM tools including AccuRev, CVS, Subversion, Git, Mercurial, Perforce, Clearcase and RTC, and can execute Apache Ant and Apache Maven based projects as well as arbitrary shell scripts and Windows batch commands. Builds can be started by various means, including being triggered by commit in a version control system. [Jenkins](http://tekslate.com/tutorials/jenkins) monitors executions of repeated jobs, such as building a software project or jobs run by cron.
 
 ## Key Features:
 
-100+ Interview Questions & Answers with explanations
-Real-time scenario based interview questions
-We cover interview questions for experienced, freshers and students
-Our interview questions will help to sharpen their knowledge and crack the interview
+* 100+ Interview Questions & Answers with explanations
+* Real-time scenario based [interview quesyions](http://tekslate.com/jenkins-interview-questions-and-answers)
+* We cover interview questions for experienced, freshers and students
+* Our interview questions will help to sharpen their knowledge and crack the interview
 
 ## About Tekslate
 
