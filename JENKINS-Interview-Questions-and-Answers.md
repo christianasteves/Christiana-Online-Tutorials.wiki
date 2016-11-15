@@ -5,7 +5,7 @@ Jenkins is an open source continuous integration tool written in Java. The proje
 ## Key Features:
 
 * 100+ Interview Questions & Answers with explanations
-* Real-time scenario based [interview quesyions](http://tekslate.com/jenkins-interview-questions-and-answers)
+* Real-time scenario based [interview questions](http://tekslate.com/jenkins-interview-questions-and-answers)
 * We cover interview questions for experienced, freshers and students
 * Our interview questions will help to sharpen their knowledge and crack the interview
 
