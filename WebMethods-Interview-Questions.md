@@ -2,7 +2,7 @@
 
 The WebMethods is an integration Platform that has many different runtime components &  various Development tools. It includes EAI & B2B capability. The WebMethods supports many e-standards Like XML Rosetta Net ,EDI etc. WebMethods is considered an middleware market. The main competitors of Webmethods are TIBCO, Vitria, See beyond & IBM WebSphere MQ product series. It  provides a good graphical tool to produce flow service that do mapping from any data format into the other format & connecting different application together.
 
-Key Features:
+**Key Features:**
 
 •	100+ Interview Questions & Answers with explanations
 •	Real-time scenario based [interview questions](http://tekslate.com/webmethods-interview-questions-and-answers)
