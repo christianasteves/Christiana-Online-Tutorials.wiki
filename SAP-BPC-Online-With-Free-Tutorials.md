@@ -23,4 +23,4 @@ SAP Business Planning and Consolidation [SAP BPC](http://tekslate.com/sap-bpc-tr
 
 TekSlate is the largest provider of high quality online tutorial courses. It is conceptualized and initiated by several multidisciplinary and ingenious software technocrats having a combined experience of more than 10 yrs in the industry. Some of our popular courses are Pentaho, SAP, Cassandra, DataScience, SAS, Salesforce, Node.js, MongoDB, Puppet, Angular JS, DevOps, OpenStack and AWS Training,etc
 
-For Free Demo Please Contact: USA: +1-973 9105 725; INDIA: +91-905 294 3388 Url:  Email: Email Me Here Website: tekslate.com/
+For Free Demo Please Contact: USA: +1-973 9105 725; INDIA: +91-905 294 3388 Url:http://tekslate.com/sap-bpc-training/  Email: Email Me Here Website: tekslate.com/
