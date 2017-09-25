@@ -1,0 +1,3 @@
+IBS Schreiber is a leader within the checking out of technical and organizational safety for SAP systems. From the enjoy of numerous hundred examinations, not best experience and bdd5b54adb3c84011c7516ef3ab47e54 have grown, expertise additionally particular tools and quality practices. "SAP HANA represents a actual leap forward for present protection architectures in SAP," stated Thomas Tiede, coping with Director of IBS Schreiber.
+
+clients want to address [sap basis training](https://tekslate.com/sap-basis-training/) drastically modified safety infrastructure at an early level before the changeover and adapt their security architecture accordingly. For clients who already use SAP HANA, we offer a radical examination of IT safety by means of our specialists.
